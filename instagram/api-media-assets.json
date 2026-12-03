@@ -6,14 +6,6 @@
   "requires": "Meta Business Login, verified app/token, pilot PUBLISHED, duplicate ledger and owner approval before new publisher",
   "items": [
     {
-      "article_id": 616,
-      "article_url": "https://www.survival40.com/40s-mens-casual-clothes-how-many/",
-      "source_png": "https://raw.githubusercontent.com/BL4GS/survival40-auto/main/assets/instagram/auto/616.png",
-      "public_jpeg_url": "https://raw.githubusercontent.com/BL4GS/survival40-auto/main/assets/instagram/api-jpeg/616.jpg",
-      "sha256": "35335b1f32b57fedc8a32ff43aea7037e2e7b11857b60d6bff1563d9f14b0de6",
-      "status": "MEDIA_ONLY_NOT_PUBLISHED"
-    },
-    {
       "article_id": 617,
       "article_url": "https://www.survival40.com/40s-mens-shoe-odor-foot-care/",
       "source_png": "https://raw.githubusercontent.com/BL4GS/survival40-auto/main/assets/instagram/auto/617.png",
@@ -83,6 +75,14 @@
       "source_png": "https://raw.githubusercontent.com/BL4GS/survival40-auto/main/assets/instagram/auto/569.png",
       "public_jpeg_url": "https://raw.githubusercontent.com/BL4GS/survival40-auto/main/assets/instagram/api-jpeg/569.jpg",
       "sha256": "76929b97d2e6229ccb201118da65a96fb389905fd42d3d62e086b93e96977a2b",
+      "status": "MEDIA_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "article_id": 668,
+      "article_url": "https://www.survival40.com/winter-coat-knit-static-electricity/",
+      "source_png": "https://raw.githubusercontent.com/BL4GS/survival40-auto/main/assets/instagram/auto/668.png",
+      "public_jpeg_url": "https://raw.githubusercontent.com/BL4GS/survival40-auto/main/assets/instagram/api-jpeg/668.jpg",
+      "sha256": "c8d981efe05a351434549b3a4d8065b1ac1e413e53db98fa1701e686dab0686d",
       "status": "MEDIA_ONLY_NOT_PUBLISHED"
     }
   ]
