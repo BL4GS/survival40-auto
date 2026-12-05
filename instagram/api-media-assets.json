@@ -6,14 +6,6 @@
   "requires": "Meta Business Login, verified app/token, pilot PUBLISHED, duplicate ledger and owner approval before new publisher",
   "items": [
     {
-      "article_id": 518,
-      "article_url": "https://www.survival40.com/40s-year-end-party-morning-after-care/",
-      "source_png": "https://raw.githubusercontent.com/BL4GS/survival40-auto/main/assets/instagram/auto/518.png",
-      "public_jpeg_url": "https://raw.githubusercontent.com/BL4GS/survival40-auto/main/assets/instagram/api-jpeg/518.jpg",
-      "sha256": "2e1fd60958faeab3f0cae6331c27caf520a25a16e3f6509c4ada13927bc22ed8",
-      "status": "MEDIA_ONLY_NOT_PUBLISHED"
-    },
-    {
       "article_id": 635,
       "article_url": "https://www.survival40.com/40s-mens-pillow-smell-cover-washing-care/",
       "source_png": "https://raw.githubusercontent.com/BL4GS/survival40-auto/main/assets/instagram/auto/635.png",
@@ -83,6 +75,14 @@
       "source_png": "https://raw.githubusercontent.com/BL4GS/survival40-auto/main/assets/instagram/auto/671.png",
       "public_jpeg_url": "https://raw.githubusercontent.com/BL4GS/survival40-auto/main/assets/instagram/api-jpeg/671.jpg",
       "sha256": "9a069812be9382b1614f6a972e9e2fa006bf6480bd4bba27699146cdb9245a2a",
+      "status": "MEDIA_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "article_id": 675,
+      "article_url": "https://www.survival40.com/how-to-dry-wet-leather-shoes/",
+      "source_png": "https://raw.githubusercontent.com/BL4GS/survival40-auto/main/assets/instagram/auto/675.png",
+      "public_jpeg_url": "https://raw.githubusercontent.com/BL4GS/survival40-auto/main/assets/instagram/api-jpeg/675.jpg",
+      "sha256": "0092b3446e334841b81ab89ed730436b77ca001d73524c0ed6bee3e50d404bbe",
       "status": "MEDIA_ONLY_NOT_PUBLISHED"
     }
   ]
