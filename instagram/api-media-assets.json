@@ -6,14 +6,6 @@
   "requires": "Meta Business Login, verified app/token, pilot PUBLISHED, duplicate ledger and owner approval before new publisher",
   "items": [
     {
-      "article_id": 635,
-      "article_url": "https://www.survival40.com/40s-mens-pillow-smell-cover-washing-care/",
-      "source_png": "https://raw.githubusercontent.com/BL4GS/survival40-auto/main/assets/instagram/auto/635.png",
-      "public_jpeg_url": "https://raw.githubusercontent.com/BL4GS/survival40-auto/main/assets/instagram/api-jpeg/635.jpg",
-      "sha256": "b702d5a25853505d4d5d1fd941bfc6f2975ebf30b5e7e136cf3a40a5d9c2a0ca",
-      "status": "MEDIA_ONLY_NOT_PUBLISHED"
-    },
-    {
       "article_id": 530,
       "article_url": "https://www.survival40.com/40s-alcohol-after-strength-training/",
       "source_png": "https://raw.githubusercontent.com/BL4GS/survival40-auto/main/assets/instagram/auto/530.png",
@@ -83,6 +75,14 @@
       "source_png": "https://raw.githubusercontent.com/BL4GS/survival40-auto/main/assets/instagram/auto/675.png",
       "public_jpeg_url": "https://raw.githubusercontent.com/BL4GS/survival40-auto/main/assets/instagram/api-jpeg/675.jpg",
       "sha256": "0092b3446e334841b81ab89ed730436b77ca001d73524c0ed6bee3e50d404bbe",
+      "status": "MEDIA_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "article_id": 679,
+      "article_url": "https://www.survival40.com/bedroom-window-condensation/",
+      "source_png": "https://raw.githubusercontent.com/BL4GS/survival40-auto/main/assets/instagram/auto/679.png",
+      "public_jpeg_url": "https://raw.githubusercontent.com/BL4GS/survival40-auto/main/assets/instagram/api-jpeg/679.jpg",
+      "sha256": "cb4291a9a5ee9e4fe7ba36ef28bafafc25c93aa7659a51137411de4face69960",
       "status": "MEDIA_ONLY_NOT_PUBLISHED"
     }
   ]
