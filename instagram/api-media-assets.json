@@ -6,14 +6,6 @@
   "requires": "Meta Business Login, verified app/token, pilot PUBLISHED, duplicate ledger and owner approval before new publisher",
   "items": [
     {
-      "article_id": 544,
-      "article_url": "https://www.survival40.com/40s-wpc-vs-wpi-protein/",
-      "source_png": "https://raw.githubusercontent.com/BL4GS/survival40-auto/main/assets/instagram/auto/544.png",
-      "public_jpeg_url": "https://raw.githubusercontent.com/BL4GS/survival40-auto/main/assets/instagram/api-jpeg/544.jpg",
-      "sha256": "a1cd37e5b6c35464a530d022f448a08e03fcefa6fbf2325bae39c96ebfec8afa",
-      "status": "MEDIA_ONLY_NOT_PUBLISHED"
-    },
-    {
       "article_id": 568,
       "article_url": "https://www.survival40.com/40s-winter-bedroom-temperature-sleep/",
       "source_png": "https://raw.githubusercontent.com/BL4GS/survival40-auto/main/assets/instagram/auto/568.png",
@@ -83,6 +75,14 @@
       "source_png": "https://raw.githubusercontent.com/BL4GS/survival40-auto/main/assets/instagram/auto/691.png",
       "public_jpeg_url": "https://raw.githubusercontent.com/BL4GS/survival40-auto/main/assets/instagram/api-jpeg/691.jpg",
       "sha256": "0484406199f454f1cfbc02e27d25dfad0c3a4b3f232a136cdbacd1aa8a77ce4b",
+      "status": "MEDIA_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "article_id": 695,
+      "article_url": "https://www.survival40.com/frozen-rice-reheating/",
+      "source_png": "https://raw.githubusercontent.com/BL4GS/survival40-auto/main/assets/instagram/auto/695.png",
+      "public_jpeg_url": "https://raw.githubusercontent.com/BL4GS/survival40-auto/main/assets/instagram/api-jpeg/695.jpg",
+      "sha256": "9397ea99d3014343ae9bf757cb61d87f648a228520a0cf51fbd1f75f15618d86",
       "status": "MEDIA_ONLY_NOT_PUBLISHED"
     }
   ]
