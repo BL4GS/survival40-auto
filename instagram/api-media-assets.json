@@ -6,14 +6,6 @@
   "requires": "Meta Business Login, verified app/token, pilot PUBLISHED, duplicate ledger and owner approval before new publisher",
   "items": [
     {
-      "article_id": 568,
-      "article_url": "https://www.survival40.com/40s-winter-bedroom-temperature-sleep/",
-      "source_png": "https://raw.githubusercontent.com/BL4GS/survival40-auto/main/assets/instagram/auto/568.png",
-      "public_jpeg_url": "https://raw.githubusercontent.com/BL4GS/survival40-auto/main/assets/instagram/api-jpeg/568.jpg",
-      "sha256": "047e07a241b30b60f1c2b6f3002abed1db3bfd2145b21ada20836fb186d04388",
-      "status": "MEDIA_ONLY_NOT_PUBLISHED"
-    },
-    {
       "article_id": 569,
       "article_url": "https://www.survival40.com/40s-warm-food-winter-meals/",
       "source_png": "https://raw.githubusercontent.com/BL4GS/survival40-auto/main/assets/instagram/auto/569.png",
@@ -83,6 +75,14 @@
       "source_png": "https://raw.githubusercontent.com/BL4GS/survival40-auto/main/assets/instagram/auto/695.png",
       "public_jpeg_url": "https://raw.githubusercontent.com/BL4GS/survival40-auto/main/assets/instagram/api-jpeg/695.jpg",
       "sha256": "9397ea99d3014343ae9bf757cb61d87f648a228520a0cf51fbd1f75f15618d86",
+      "status": "MEDIA_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "article_id": 703,
+      "article_url": "https://www.survival40.com/prevent-frozen-water-pipes/",
+      "source_png": "https://raw.githubusercontent.com/BL4GS/survival40-auto/main/assets/instagram/auto/703.png",
+      "public_jpeg_url": "https://raw.githubusercontent.com/BL4GS/survival40-auto/main/assets/instagram/api-jpeg/703.jpg",
+      "sha256": "ba349f1479de6b71d96d6a134c7fd6dc759b67c44a63b50b2323651b41bebbfc",
       "status": "MEDIA_ONLY_NOT_PUBLISHED"
     }
   ]
