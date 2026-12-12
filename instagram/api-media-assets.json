@@ -6,14 +6,6 @@
   "requires": "Meta Business Login, verified app/token, pilot PUBLISHED, duplicate ledger and owner approval before new publisher",
   "items": [
     {
-      "article_id": 569,
-      "article_url": "https://www.survival40.com/40s-warm-food-winter-meals/",
-      "source_png": "https://raw.githubusercontent.com/BL4GS/survival40-auto/main/assets/instagram/auto/569.png",
-      "public_jpeg_url": "https://raw.githubusercontent.com/BL4GS/survival40-auto/main/assets/instagram/api-jpeg/569.jpg",
-      "sha256": "76929b97d2e6229ccb201118da65a96fb389905fd42d3d62e086b93e96977a2b",
-      "status": "MEDIA_ONLY_NOT_PUBLISHED"
-    },
-    {
       "article_id": 668,
       "article_url": "https://www.survival40.com/winter-coat-knit-static-electricity/",
       "source_png": "https://raw.githubusercontent.com/BL4GS/survival40-auto/main/assets/instagram/auto/668.png",
@@ -83,6 +75,14 @@
       "source_png": "https://raw.githubusercontent.com/BL4GS/survival40-auto/main/assets/instagram/auto/703.png",
       "public_jpeg_url": "https://raw.githubusercontent.com/BL4GS/survival40-auto/main/assets/instagram/api-jpeg/703.jpg",
       "sha256": "ba349f1479de6b71d96d6a134c7fd6dc759b67c44a63b50b2323651b41bebbfc",
+      "status": "MEDIA_ONLY_NOT_PUBLISHED"
+    },
+    {
+      "article_id": 707,
+      "article_url": "https://www.survival40.com/car-windshield-frost/",
+      "source_png": "https://raw.githubusercontent.com/BL4GS/survival40-auto/main/assets/instagram/auto/707.png",
+      "public_jpeg_url": "https://raw.githubusercontent.com/BL4GS/survival40-auto/main/assets/instagram/api-jpeg/707.jpg",
+      "sha256": "1e291c4ff21688b2b5060e28f263af160a5cc3b0a8647d917d1b802c00e27dfb",
       "status": "MEDIA_ONLY_NOT_PUBLISHED"
     }
   ]
